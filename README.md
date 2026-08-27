@@ -1,14 +1,9 @@
 # Real-Time Fraud Detection System
 
-A machine learning system that scores credit card transactions for fraud risk in real time, built as Project 2 of a 12-week Applied ML Engineering program.
-
+A machine learning system that scores credit card transactions for fraud risk in real time.
 ## What this does
 
 Given a transaction's features, the system returns a fraud probability, a fraud/not-fraud decision, and a risk level (low/medium/high) — in about 15ms per transaction, fast enough for real-time use.
-
-## Live demo
-
-[Add a link here if you deploy it — see "Running it" below for how a client can run it themselves]
 
 ## Architecture
 Training (train.py) → MLflow Registry → FastAPI (/predict) → Stream Simulator
@@ -74,4 +69,4 @@ python simulator/stream_simulator.py
 Python, XGBoost, scikit-learn, MLflow, FastAPI, Docker, pandas
 
 ---
-Built by [your name] as part of a 12-week Applied ML Engineering Development Program.
+Built by Aremu Gideon Marvelous as part of a 12-week Applied ML Engineering Development Program.
